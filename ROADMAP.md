@@ -2,7 +2,7 @@
 
 ## Phase 0 — Brand & community ✅ In progress
 - [x] Name, brand, and X account live — [@OnVibeBase](https://x.com/OnVibeBase)
-- [x] Tokenomics published before any sale
+- [x] Tokenomics published before any token exists (revised 27 Nov 2026 for the Bankr launch structure)
 - [ ] First 1,000 organic followers
 - [ ] Community channels (Telegram/Discord) and guild system announced
 
@@ -19,10 +19,9 @@
 - [ ] Base App / Farcaster mini-app
 
 ## Phase 3 — Token
-- [ ] Partner-community airdrop snapshot (announced ≥7 days in advance)
-- [ ] Public sale (5% of supply, 100% unlock at TGE) — only after the mainnet product works
-- [ ] TGE and Uniswap listing; LP lock/burn transaction published
-- [ ] Buyback & burn flywheel activated; staking live
+- [ ] $ONVB issued via Bankr on Base: 100B fixed supply, 85% seeded to a Uniswap v4 pool, 15% creator vest (30-day cliff, 12-month linear) — no sale, no presale
+- [ ] Testnet points snapshot for community distribution from the creator vest (announced ≥7 days in advance)
+- [ ] Buyback & burn program activated from creator fees; every claim and burn published
 
 ## Phase 4 — Growth
 - [ ] Featured listings voted by stakers

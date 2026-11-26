@@ -35,8 +35,8 @@ Most tokens on Base die within 24 hours of launch. The ideas usually aren't the 
 ## What makes it different
 
 - **Vibe Score** — An on-chain reputation score for every creator: launch history, whether LP was locked, and holder retention after graduation. Good creators become visible; serial ruggers can't hide behind a fresh wallet.
-- **Fee flywheel** — Platform fees buy back **$ONVB**. Part is burned forever, part is shared with stakers. Every buyback and burn is published with a transaction link.
-- **Community-first supply** — 55% of $ONVB supply is pointed at users: community rewards, a partner-community airdrop, and a public sale that unlocks 100% at TGE. Full details in [TOKENOMICS.md](TOKENOMICS.md), published before any sale exists.
+- **Fee flywheel** — Creator fees from the $ONVB pool (and later, launchpad platform fees) fund buybacks: 50% of claimed creator fees buy back $ONVB and burn it. Every claim, buyback and burn is published with a transaction link.
+- **Radically simple supply** — 100B fixed. At launch via Bankr, 85% seeds the public Uniswap v4 pool and the only other allocation is a 15% creator vest (30-day cliff, 12-month linear), half of it earmarked for community rewards including testnet users. No sale, no presale, no insider allocations. Full details in [TOKENOMICS.md](TOKENOMICS.md).
 - **Social-native** — A mini-app for the Base App / Farcaster so launching and trading can happen inside the feed.
 
 ## Status
