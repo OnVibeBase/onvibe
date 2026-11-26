@@ -1,0 +1,10 @@
+# secrets & local
+.env
+.env.*
+*.key
+*.pem
+seed*.txt
+mnemonic*.txt
+.DS_Store
+node_modules/
+dist/
